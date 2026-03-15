@@ -55,7 +55,7 @@ def _save_metrics(accuracy, report, cm, labels):
         f.write("  NEWS ARTICLE CLASSIFICATION — RESULTS\n")
         f.write("=" * 50 + "\n\n")
         f.write(f"Dataset    : BBC News Dataset\n")
-        f.write(f"Model      : Logistic Regression (TF-IDF features)\n\n")
+        f.write(f"Model      : Linear SVM (TF-IDF features)\n\n")
         f.write(f"Test Accuracy : {accuracy:.4f} ({accuracy * 100:.2f}%)\n\n")
         f.write("Classification Report:\n")
         f.write(report + "\n")

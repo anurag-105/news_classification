@@ -3,7 +3,7 @@
 ==================================================
 
 Dataset    : BBC News Dataset
-Model      : Logistic Regression (TF-IDF features)
+Model      : Linear SVM (TF-IDF features)
 
 Test Accuracy : 0.9910 (99.10%)
 
