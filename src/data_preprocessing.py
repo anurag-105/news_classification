@@ -78,10 +78,14 @@ def load_and_preprocess() -> pd.DataFrame:
 
     # Remove empty rows after cleaning
     df = df[df["cleaned_text"].str.strip() != ""]
-
     print(f"[4/4] Saving processed data...")
+
+    # Keep only required columns
+    df = df[[LABEL_COLUMN, "cleaned_text"]]
+
     os.makedirs(os.path.dirname(PROCESSED_DATA_PATH), exist_ok=True)
     df.to_csv(PROCESSED_DATA_PATH, index=False)
+
     print(f"      Processed data saved → {PROCESSED_DATA_PATH}")
     print(f"      Categories: {sorted(df[LABEL_COLUMN].unique())}")
     print(f"      Total articles: {len(df)}")
