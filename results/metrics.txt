@@ -1,0 +1,29 @@
+==================================================
+  NEWS ARTICLE CLASSIFICATION — RESULTS
+==================================================
+
+Dataset    : BBC News Dataset
+Model      : Logistic Regression (TF-IDF features)
+
+Test Accuracy : 0.9910 (99.10%)
+
+Classification Report:
+               precision    recall  f1-score   support
+
+     business     1.0000    0.9804    0.9901       102
+entertainment     0.9872    1.0000    0.9935        77
+     politics     0.9880    0.9762    0.9820        84
+        sport     0.9903    1.0000    0.9951       102
+         tech     0.9877    1.0000    0.9938        80
+
+     accuracy                         0.9910       445
+    macro avg     0.9906    0.9913    0.9909       445
+ weighted avg     0.9911    0.9910    0.9910       445
+
+Confusion Matrix:
+                      business    entertainment         politics            sport             tech
+       business            100                0                1                1                0
+  entertainment              0               77                0                0                0
+       politics              0                1               82                0                1
+          sport              0                0                0              102                0
+           tech              0                0                0                0               80
